@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title lang="en">Blossom</title>
+    <meta name="description" content="Официальный сайт ресторана Blossom.">
+    <meta name="keywords" content="ресторан, банкетный зал, блюда, купить еду, забронировать столик">
+    <meta name="author" content="Филевская Анастасия">
+</head>
+<body>
+<header>
+    <a href="major.html"><img src="htdocs/img/logos/Logo.png" alt="Логотип"></a>
+    <form action="/search" method="get">
+        <label><input type="text" name="sp" placeholder="Поиск...">Поиск по сайту</label>
+        <button type="submit">Найти</button>
+    </form>
+    <nav>
+        <ul>
+            <li><a href="catalog.html" class="button">Каталог</a></li>
+            <li><a href="basket.html" class="button">Корзина</a></li>
+            <li><a href="booking.html" class="button">Бронирование</a></li>
+        </ul>
+    </nav>
+    <a href="authorization.html" class="button">Авторизация</a>
+</header>
+<main>
+    <section class="person-info">
+        <h1>Личная информация</h1>
+        <form>
+            <p>
+                <label>Фамилия<input type="text" name="surname" placeholder="Иванов" required></label>
+            </p>
+            <p>
+                <label>Имя<input type="text" name="name" placeholder="Иван" required></label>
+            </p>
+            <p>
+                <label>Отчество<input type="text" name="surname" placeholder="Иванович"></label>
+            </p>
+            <p>
+                <label>Телефон<input type="tel" name="phone" placeholder="+79876543210" required></label>
+            </p>
+            <p>
+                <label>Дата рождения<input type="date" name="birthday" placeholder="01.01.1950"></label>
+            </p>
+            <p>
+                <label>Email<input type="email" name="email" placeholder="Example@mail.ru"></label>
+            </p>
+        </form>
+    </section>
+</main>
+<footer class="contacts">
+    <nav>
+        <ul>
+            <li>
+                <a href="https://t.me/rest_blossom"><img src="htdocs/img/logos/telegram.png" alt="Значок-ссылка на Телеграм" class="contacts"></a>
+            </li>
+            <li>
+                <a href="https://vk.com/rest.blossom"><img src="htdocs/img/logos/vk.png" alt="Значок-ссылка на ВКонтакте" class="contacts"></a>
+            </li>
+            <li>
+                <a href="mailto:rest_blossom@mail.ru"><img src="htdocs/img/logos/mail.png" alt="Значок-ссылка на электронную почту" class="contacts"></a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/rest_blossom"><img src="htdocs/img/logos/instagram.png" alt="Значок-ссылка на Инстаграм" class="contacts"></a>
+            </li>
+        </ul>
+    </nav>
+    <section class="opening-hours">
+        <p><strong>Часы работы ресторана:</strong></p>
+        <p><em>ПН-ПТ:</em>10:00-22:00</p>
+        <p><em>СБ-ВС:</em>8:00-00:00</p>
+    </section>
+    <p>Телефон головного офиса: +7(123)456-78-99</p>
+    <p lang="en" class="basement">Copyright &copy; 2025 "Blossom". All rights reserved.</p>
+</footer>
+</body>
+</html>
