@@ -6,12 +6,13 @@
   <meta name="description" content="Официальный сайт ресторана Blossom.">
   <meta name="keywords" content="ресторан, банкетный зал, блюда, купить еду, забронировать столик">
   <meta name="author" content="Филевская Анастасия">
+  <link rel="stylesheet" href="styles/major.css">
 </head>
 <body>
 <header>
   <a href="major.html"><img src="htdocs/img/logos/Logo.png" alt="Логотип"></a>
   <form action="/search" method="get">
-    <label><input type="text" name="sp" placeholder="Поиск...">Поиск по сайту</label>
+    <label><input type="text" name="sp" placeholder="Поиск..."><span class="sr-only">Поиск по сайту</span></label>
     <button type="submit">Найти</button>
   </form>
   <nav>
@@ -39,10 +40,10 @@
   </article>
   <section class="addresses">
     <h3>Наши залы, доступные для бронирования:</h3>
-    <ul class="address-grid">
+    <ul>
       <li class="address-item">
-        <img src="htdocs/img/halls/Garden_Of_Eden_Hole.png" alt="Зал 'Райский сад'">
-        <h3 lang="en">Blossom - Garden of Eden</h3>
+        <img src="htdocs/img/halls/Desert_Rose_Hole.png" alt="Зал 'Райский сад'">
+        <h4 lang="en">Blossom - Garden of Eden</h4>
         <p>СПБ, ул.Глинки, д.2</p>
         <p>м. Сенная площадь</p>
         <p>м. Адмиралтейская</p>
@@ -50,14 +51,14 @@
       </li>
       <li class="address-item">
         <img src="htdocs/img/halls/Rainforest_Hole.png" alt="Зал 'Тропический лес'">
-        <h3 lang="en">Blossom - Rainforest</h3>
+        <h4 lang="en">Blossom - Rainforest</h4>
         <p>СПБ, Каменноостровский просп., д.47</p>
         <p>м. Петроградская</p>
         <p>Телефон: +7(123)456-78-91</p>
       </li>
       <li class="address-item">
         <img src="htdocs/img/halls/Desert_Rose_Hole.png" alt="Зал 'Райский сад'">
-        <h3 lang="en">Blossom - Desert Rose</h3>
+        <h4 lang="en">Blossom - Desert Rose</h4>
         <p>СПБ, наб. реки Смоленки, д.33</p>
         <p>м. Приморская</p>
         <p>Телефон: +7(123)456-78-92</p>
@@ -81,12 +82,11 @@
       </li>
     </ul>
     <sup>*Стоимость аренды без учёта еды и напитков.</sup>
-    <img src="htdocs/img/backgrounds/for_booking_info.jpg" alt="Однотонное фоновое изображение">
   </section>
   <img src="htdocs/img/backgrounds/narrow_strip_decoration.jpg" alt="Декоративное фоновое изображение">
   <section class="schedule">
-    <h1>Выберите зал:</h1>
     <div class="halls-selection">
+      <h1>Выберите зал:</h1>
       <button>Blossom - Garden of Eden</button>
       <button>Blossom - Rainforest</button>
       <button>Blossom - Desert</button>

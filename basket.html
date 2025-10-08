@@ -6,12 +6,13 @@
   <meta name="description" content="Официальный сайт ресторана Blossom.">
   <meta name="keywords" content="ресторан, банкетный зал, блюда, купить еду, забронировать столик">
   <meta name="author" content="Филевская Анастасия">
+  <link rel="stylesheet" href="styles/major.css">
 </head>
 <body>
 <header>
   <a href="major.html"><img src="htdocs/img/logos/Logo.png" alt="Логотип"></a>
   <form action="/search" method="get">
-    <label><input type="text" name="sp" placeholder="Поиск...">Поиск по сайту</label>
+    <label><input type="text" name="sp" placeholder="Поиск..."><span class="sr-only">Поиск по сайту</span></label>
     <button type="submit">Найти</button>
   </form>
   <nav>
@@ -26,8 +27,7 @@
 <main>
   <section class="basket-description">
     <h1><strong>Корзина</strong></h1>
-    <p>Проверьте состав заказа перед оформлением:</p>
-    <img src="htdocs/img/backgrounds/narrow_strip_decoration.jpg" alt="Декоративное фоновое изображение">
+    <h3>Проверьте состав заказа перед оформлением:</h3>
   </section>
   <section class="basket-items">
     <table>
@@ -99,7 +99,7 @@
     <form>
       <p>
         <label for="delivery-address">Адрес доставки</label>
-        <input type="text" id="delivery-address" placeholder="Введите адрес доставки" value="Ул., д., кв.(опционально)" required>
+        <input type="text" id="delivery-address" placeholder="Ул., д., кв.(опционально)" required>
       </p>
       <label for="delivery-hour">Время доставки</label>
       <select id="delivery-hour" required>
@@ -129,6 +129,7 @@
         <label for="delivery-comment">Комментарий к доставке</label>
         <textarea id="delivery-comment" placeholder="Например: код домофона, этаж и т.д." rows="2" cols="25"></textarea>
       </p>
+      <button type="submit">Сохранить адрес</button>
     </form>
   </section>
   <section class="payment-info">
@@ -151,8 +152,6 @@
           Бесконтактная оплата (Apple Pay/Google Pay)
         </label>
       </p>
-    </form>
-    <form>
       <h2>Заполните данные карты</h2>
       <p>
         <label for="card-number">Номер карты</label>
@@ -170,9 +169,10 @@
         <label for="card-cvv">CVV код</label>
         <input type="password" id="card-cvv" placeholder="000" required>
       </p>
+      <button type="submit">Сохранить способ оплаты</button>
     </form>
   </section>
-  <button>Оформить заказ</button>
+  <button class="set-an-order">Оформить заказ</button>
 </main>
 <footer class="contacts">
   <nav>

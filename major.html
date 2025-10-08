@@ -6,12 +6,13 @@
     <meta name="description" content="Официальный сайт ресторана Blossom.">
     <meta name="keywords" content="ресторан, банкетный зал, еда в Питере, купить еду, забронировать столик">
     <meta name="author" content="Филевская Анастасия">
+    <link rel="stylesheet" href="styles/major.css">
 </head>
 <body>
 <header>
     <a href="major.html"><img src="htdocs/img/logos/Logo.png" alt="Логотип"></a>
     <form action="/search" method="get">
-        <label><input type="text" name="sp" placeholder="Поиск...">Поиск по сайту</label>
+        <label><input type="text" name="sp" placeholder="Поиск..."><span class="sr-only">Поиск по сайту</span></label>
         <button type="submit">Найти</button>
     </form>
     <nav>
@@ -29,14 +30,13 @@
         <p>Сеть ресторанов с уникальным оформлением залов живыми цветами от нашего партнёра <span lang="en">"Blossom-flowers"</span>.</p>
         <p>Насладитесь изысканными блюдами от лучших поваров, погрузившись в атмосферу цветущего сада или тропического леса.</p>
         <blockquote>
-            <q>"Нет любви более искренней, чем любовь к еде"</q>
+            <q>Нет любви более искренней, чем любовь к еде</q>
             <cite>— Бернард Шоу</cite>
         </blockquote>
-        <img src="htdocs/img/backgrounds/for_major_description.png" alt="Однотонное фоновое изображение">
     </article>
     <section class="addresses">
         <h3>Наши филиалы:</h3>
-        <ul class="address-grid">
+        <ul>
             <li class="address-item">
                 <img src="htdocs/img/halls/Desert_Rose_Hole.png" alt="Зал 'Райский сад'">
                 <h4 lang="en">Blossom - Garden of Eden</h4>
@@ -63,7 +63,7 @@
     </section>
     <section class="catalog-examples">
         <h2 class="section-name">Каталог</h2>
-        <ul class="dishes-grid">
+        <ul>
             <li class="dish-item">
                 <img src="htdocs/img/meals/Ratatouille.png" alt="Фото блюда 'Рататуй'">
                 <p class="dish-name">Рататуй</p>
@@ -93,18 +93,18 @@
         <a href="catalog.html" class="button">ПЕРЕЙТИ В КАТАЛОГ</a>
     </aside>
     <section class="faq">
-        <h2>FAQ</h2>
+        <h3>FAQ</h3>
         <ol class="faq-list">
             <li class="faq-item">
-                <h3>Есть ли у ресторана доставка?</h3>
-                <p>Да. Наш ресторан занимается доставкой по всему городу. Вы можете оформить заказ через раздел <a href="catalog.html" class="button">"Каталог"</a>.</p>
+                <h4>Есть ли у ресторана доставка?</h4>
+                <p>Да. Наш ресторан занимается доставкой по всему городу. Вы можете оформить заказ через раздел <a href="catalog.html">"Каталог"</a></p>
             </li>
             <li class="faq-item">
-                <h3>Можно ли забронировать зал для мероприятия?</h3>
-                <p>Да. В нашем ресторане проводятся мероприятия. Вы можете забронировать зал через раздел <a href="booking.html" class="button">"Бронирование"</a>.</p>
+                <h4>Можно ли забронировать зал для мероприятия?</h4>
+                <p>Да. В нашем ресторане проводятся мероприятия. Вы можете забронировать зал через раздел <a href="booking.html">"Бронирование"</a></p>
             </li>
             <li class="faq-item">
-                <h3>Создана ли у ресторана инфраструктура для маломобильных людей?</h3>
+                <h4>Создана ли у ресторана инфраструктура для маломобильных людей?</h4>
                 <p>Да. В ресторане имеются пандусы, кнопки вызова помощи, специализированные санузлы, заниженные столы и обученный персонал.</p>
             </li>
         </ol>
