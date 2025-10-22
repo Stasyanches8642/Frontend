@@ -6,7 +6,9 @@
     <meta name="description" content="Официальный сайт ресторана Blossom.">
     <meta name="keywords" content="ресторан, банкетный зал, еда в Питере, купить еду, забронировать столик">
     <meta name="author" content="Филевская Анастасия">
+    <link rel="stylesheet" href="styles/common.css">
     <link rel="stylesheet" href="styles/major.css">
+    <link rel="stylesheet" href="styles/media.css">
 </head>
 <body>
 <header>
@@ -25,42 +27,41 @@
     <a href="authorization.html" class="button">Авторизация</a>
 </header>
 <main>
-    <article class="major-description">
-        <h2 class="section-name" lang="en">Blossom</h2>
-        <p>Сеть ресторанов с уникальным оформлением залов живыми цветами от нашего партнёра <span lang="en">"Blossom-flowers"</span>.</p>
-        <p>Насладитесь изысканными блюдами от лучших поваров, погрузившись в атмосферу цветущего сада или тропического леса.</p>
-        <blockquote>
-            <q>Нет любви более искренней, чем любовь к еде</q>
-            <cite>— Бернард Шоу</cite>
-        </blockquote>
-    </article>
-    <section class="addresses">
-        <h3>Наши филиалы:</h3>
-        <ul>
-            <li class="address-item">
-                <img src="htdocs/img/halls/Desert_Rose_Hole.png" alt="Зал 'Райский сад'">
-                <h4 lang="en">Blossom - Garden of Eden</h4>
-                <p>СПБ, ул.Глинки, д.2</p>
-                <p>м. Сенная площадь</p>
-                <p>м. Адмиралтейская</p>
-                <p>Телефон: +7(123)456-78-90</p>
-            </li>
-            <li class="address-item">
-                <img src="htdocs/img/halls/Rainforest_Hole.png" alt="Зал 'Тропический лес'">
-                <h4 lang="en">Blossom - Rainforest</h4>
-                <p>СПБ, Каменноостровский просп., д.47</p>
-                <p>м. Петроградская</p>
-                <p>Телефон: +7(123)456-78-91</p>
-            </li>
-            <li class="address-item">
-                <img src="htdocs/img/halls/Desert_Rose_Hole.png" alt="Зал 'Райский сад'">
-                <h4 lang="en">Blossom - Desert Rose</h4>
-                <p>СПБ, наб. реки Смоленки, д.33</p>
-                <p>м. Приморская</p>
-                <p>Телефон: +7(123)456-78-92</p>
-            </li>
-        </ul>
-    </section>
+    <div class="three-one-container">
+        <article class="major-description">
+            <h2 class="section-name" lang="en">Blossom</h2>
+            <p>Сеть ресторанов с уникальным оформлением залов живыми цветами от нашего партнёра <span lang="en">"Blossom-flowers"</span>.</p>
+            <p>Насладитесь изысканными блюдами от лучших поваров, погрузившись в атмосферу цветущего сада или тропического леса.</p>
+            <blockquote>
+                <q>Нет любви более искренней, чем любовь к еде</q>
+                <cite>— Бернард Шоу</cite>
+            </blockquote>
+        </article>
+        <section class="addresses">
+            <h3>Наши филиалы:</h3>
+            <ul>
+                <li class="address-item">
+                    <a href="booking.html" lang="en">Blossom - Garden of Eden</a>
+                    <p>СПБ, ул.Глинки, д.2</p>
+                    <p>м. Сенная площадь</p>
+                    <p>м. Адмиралтейская</p>
+                    <p>Телефон: +7(123)456-78-90</p>
+                </li>
+                <li class="address-item">
+                    <a href="booking.html" lang="en">Blossom - Rainforest</a>
+                    <p>СПБ, Каменноостровский просп., д.47</p>
+                    <p>м. Петроградская</p>
+                    <p>Телефон: +7(123)456-78-91</p>
+                </li>
+                <li class="address-item">
+                    <a href="booking.html" lang="en">Blossom - Desert Rose</a>
+                    <p>СПБ, наб. реки Смоленки, д.33</p>
+                    <p>м. Приморская</p>
+                    <p>Телефон: +7(123)456-78-92</p>
+                </li>
+            </ul>
+        </section>
+    </div>
     <section class="catalog-examples">
         <h2 class="section-name">Каталог</h2>
         <ul>
@@ -88,30 +89,32 @@
                 <p><strong>375 руб</strong></p>
             </li>
         </ul>
+        <aside class="catalog-button">
+            <a href="catalog.html" class="button">ПЕРЕЙТИ В КАТАЛОГ</a>
+        </aside>
     </section>
-    <aside class="catalog-button">
-        <a href="catalog.html" class="button">ПЕРЕЙТИ В КАТАЛОГ</a>
-    </aside>
-    <section class="faq">
-        <h3>FAQ</h3>
-        <ol class="faq-list">
-            <li class="faq-item">
-                <h4>Есть ли у ресторана доставка?</h4>
-                <p>Да. Наш ресторан занимается доставкой по всему городу. Вы можете оформить заказ через раздел <a href="catalog.html">"Каталог"</a></p>
-            </li>
-            <li class="faq-item">
-                <h4>Можно ли забронировать зал для мероприятия?</h4>
-                <p>Да. В нашем ресторане проводятся мероприятия. Вы можете забронировать зал через раздел <a href="booking.html">"Бронирование"</a></p>
-            </li>
-            <li class="faq-item">
-                <h4>Создана ли у ресторана инфраструктура для маломобильных людей?</h4>
-                <p>Да. В ресторане имеются пандусы, кнопки вызова помощи, специализированные санузлы, заниженные столы и обученный персонал.</p>
-            </li>
-        </ol>
-    </section>
-    <aside class="reception-photo">
-        <img src="htdocs/img/halls/Reception.png" alt="Фото ресепшена ресторана">
-    </aside>
+    <div class="faq-reception-container">
+        <section class="faq">
+            <h3>FAQ</h3>
+            <ol class="faq-list">
+                <li class="faq-item">
+                    <h4>Есть ли у ресторана доставка?</h4>
+                    <p>Да. Наш ресторан занимается доставкой по всему городу. Вы можете оформить заказ через раздел <a href="catalog.html">"Каталог"</a></p>
+                </li>
+                <li class="faq-item">
+                    <h4>Можно ли забронировать зал для мероприятия?</h4>
+                    <p>Да. В нашем ресторане проводятся мероприятия. Вы можете забронировать зал через раздел <a href="booking.html">"Бронирование"</a></p>
+                </li>
+                <li class="faq-item">
+                    <h4>Создана ли у ресторана инфраструктура для маломобильных людей?</h4>
+                    <p>Да. В ресторане имеются пандусы, кнопки вызова помощи, специализированные санузлы, заниженные столы и обученный персонал.</p>
+                </li>
+            </ol>
+        </section>
+        <aside class="reception-photo">
+            <img src="htdocs/img/halls/Reception.png" alt="Фото ресепшена ресторана">
+        </aside>
+    </div>
     <section class="delivery-info">
         <h2>ИНФОРМАЦИЯ ПО ДОСТАВКЕ</h2>
         <ol class="delivery-info-list">

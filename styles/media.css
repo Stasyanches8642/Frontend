@@ -1,0 +1,251 @@
+﻿@media screen and (max-width: 1024px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+    main {
+        padding: 25px 30px;
+    }
+
+    header {
+        padding: 10px 20px;
+    }
+
+    header img {
+        height: 55px;
+    }
+
+    .dish-item {
+        flex: 1 1 200px;
+        max-width: 240px;
+    }
+
+    .delivery-info-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reception-photo {
+        display: none;
+    }
+
+    .faq-reception-container {
+        grid-template-columns: 1fr;
+    }
+
+    .three-one-container {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog-examples {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .catalog-examples > ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: flex-start;
+    }
+
+    .catalog-button {
+        order: 1;
+    }
+
+    .catalog-button a {
+        writing-mode: horizontal-tb;
+        transform: none;
+        padding: 15px 30px;
+        font-size: 1.2em;
+        height: auto;
+    }
+
+    .catalog-button a::after {
+        content: " >";
+        margin-left: 5px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        padding-top: 130px;
+    }
+
+    h1 {
+        font-size: 1.7em;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    header {
+        padding: 8px 15px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    header form {
+        max-width: 100%;
+        order: 3;
+    }
+
+    header nav {
+        order: 2;
+    }
+
+    header nav ul {
+        justify-content: center;
+    }
+
+    header a:last-child {
+        order: 4;
+        text-align: center;
+    }
+
+    .dish-item {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .address-item {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .delivery-info-list {
+        grid-template-columns: 1fr;
+    }
+
+    .delivery-payment-container {
+        grid-template-columns: 1fr;
+    }
+
+    header form {
+        display: none;
+    }
+
+    tr {
+        grid-template-columns: 1fr;
+    }
+
+    .basket-items tr {
+        grid-template-columns: 1fr;
+    }
+
+    .order-summary tr {
+        grid-template-columns: 1fr;
+    }
+
+    th, td {
+        text-align: center;
+    }
+
+    footer.contacts {
+        flex-direction: column;
+    }
+
+    blockquote {
+        display: none;
+    }
+
+    .catalog-button a {
+        padding: 12px 25px;
+        font-size: 1.1em;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 1.5em;
+        letter-spacing: 1px;
+    }
+
+    h2 {
+        font-size: 1.15em;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .button {
+        padding: 7px 12px;
+        font-size: 0.85em;
+    }
+
+    header img {
+        height: 50px;
+    }
+
+    footer img.contacts {
+        width: 30px;
+        height: 30px;
+    }
+
+    .delivery-info img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    main {
+        max-width: 1600px;
+    }
+
+    h1 {
+        font-size: 3em;
+    }
+
+    h2 {
+        font-size: 2.2em;
+    }
+
+    .dish-item {
+        flex: 1 1 280px;
+        max-width: 320px;
+    }
+
+    .delivery-info-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media screen and (min-width: 2560px) {
+    main {
+        max-width: 2000px;
+    }
+
+    h1 {
+        font-size: 3.5em;
+    }
+
+    h2 {
+        font-size: 2.8em;
+    }
+
+    body {
+        font-size: 18px;
+    }
+
+    header {
+        padding: 20px 50px;
+    }
+
+    main {
+        padding: 40px 60px;
+    }
+}
