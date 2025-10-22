@@ -100,25 +100,14 @@
     box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
 }
 
-.dish-item button {
-    transition: transform 0.3s ease;
-}
-
-.dish-item button:hover {
-    transform: scale(1.05);
-}
-
 .dish-item p {
     margin: 5px 0;
     font-size: 0.9em;
 }
 
-/*    BUTTONS     */
-
 .catalog-button {
     margin: 0;
     padding: 0;
-    display: flex;
     align-items: stretch;
 }
 
@@ -127,26 +116,13 @@
     transform: rotate(180deg);
     padding: 20px;
     font-size: 1.5em;
-    background-color: var(--dark-green-color);
-    color: var(--bone-color);
-    border: 3px solid var(--beige-color);
-    border-radius: 10px;
     transition: all 0.3s ease;
-    display: flex;
     align-items: center;
     justify-content: center;
-    height: 100%;
-}
-
-.catalog-button a::after {
-    content: " >";
-    font-size: 1.2em;
-    margin-left: 8px;
+    height: 85%;
 }
 
 .catalog-button a:hover {
-    background-color: var(--beige-color);
-    color: var(--dark-green-color);
     box-shadow: 0 5px 10px rgba(53, 64, 36, 0.4);
 }
 
@@ -226,7 +202,7 @@
     width: 120px;
     height: 120px;
     object-fit: cover;
-    border-radius: 50%;
+    border-radius: 5%;
     box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
     margin: 8px auto;
 }
