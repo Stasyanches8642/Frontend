@@ -18,9 +18,9 @@
     margin: 8px 0;
 }
 
-.soups-grid > ul {
+.menu > ul {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 15px;
     list-style: none;
     padding: 0;
@@ -76,4 +76,11 @@
 .dish-item p {
     margin: 5px 0;
     font-size: 0.9em;
+}
+
+.dish-item .price {
+    margin-top: auto;
+    text-align: center;
+    width: 100%;
+    padding-top: 10px;
 }

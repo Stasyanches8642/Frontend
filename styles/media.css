@@ -1,251 +1,351 @@
-﻿/*@media screen and (max-width: 1024px) {*/
-/*    h1 {*/
-/*        font-size: 2em;*/
-/*    }*/
+﻿/* МАЛЕНЬКИЕ НОУТБУКИ (до 1366px) */
 
-/*    h2 {*/
-/*        font-size: 1.5em;*/
-/*    }*/
+@media screen and (max-width: 1366px) {
 
-/*    main {*/
-/*        padding: 25px 30px;*/
-/*    }*/
+    body {
+        font-size: 15px;
+    }
 
-/*    header {*/
-/*        padding: 10px 20px;*/
-/*    }*/
+    h1 {
+        font-size: 2em;
+    }
 
-/*    header img {*/
-/*        height: 55px;*/
-/*    }*/
+    h2 {
+        font-size: 1.5em;
+    }
 
-/*    .dish-item {*/
-/*        flex: 1 1 200px;*/
-/*        max-width: 240px;*/
-/*    }*/
+    header {
+        padding: 8px 15px;
+    }
 
-/*    .delivery-info-list {*/
-/*        grid-template-columns: repeat(2, 1fr);*/
-/*    }*/
+    header img {
+        height: 50px;
+    }
 
-/*    .reception-photo {*/
-/*        display: none;*/
-/*    }*/
+    header form {
+        max-width: 300px;
+    }
 
-/*    .faq-reception-container {*/
-/*        grid-template-columns: 1fr;*/
-/*    }*/
+    header nav ul {
+        gap: 5px;
+    }
 
-/*    .three-one-container {*/
-/*        grid-template-columns: 1fr;*/
-/*    }*/
+    .button {
+        padding: 6px 12px;
+        font-size: 0.85em;
+    }
 
-/*    .catalog-examples {*/
-/*        display: flex;*/
-/*        flex-direction: column;*/
-/*    }*/
+    .three-one-container {
+        grid-template-columns: 2fr 1fr;
+        gap: 10px;
+    }
 
-/*    .catalog-examples > ul {*/
-/*        display: flex;*/
-/*        flex-wrap: wrap;*/
-/*        gap: 15px;*/
-/*        justify-content: flex-start;*/
-/*    }*/
+    .major-description {
+        background-image: none;
+        background-color: var(--beige-color);
+    }
 
-/*    .catalog-button {*/
-/*        order: 1;*/
-/*    }*/
+    .catalog-examples {
+        grid-template-columns: 1fr 1fr 0.3fr;
+    }
 
-/*    .catalog-button a {*/
-/*        writing-mode: horizontal-tb;*/
-/*        transform: none;*/
-/*        padding: 15px 30px;*/
-/*        font-size: 1.2em;*/
-/*        height: auto;*/
-/*    }*/
+    .menu > ul {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
 
-/*    .catalog-button a::after {*/
-/*        content: " >";*/
-/*        margin-left: 5px;*/
-/*    }*/
-/*}*/
+    .dish-item img {
+        height: 160px;
+    }
 
-/*@media screen and (max-width: 768px) {*/
-/*    body {*/
-/*        padding-top: 130px;*/
-/*    }*/
+    .faq-reception-container {
+        grid-template-columns: 1fr;
+    }
 
-/*    h1 {*/
-/*        font-size: 1.7em;*/
-/*    }*/
+    .reception-photo {
+        display: none;
+    }
 
-/*    h2 {*/
-/*        font-size: 1.3em;*/
-/*    }*/
+    .delivery-info-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
 
-/*    main {*/
-/*        padding: 15px;*/
-/*    }*/
+    .delivery-info img {
+        width: 100px;
+        height: 100px;
+    }
 
-/*    header {*/
-/*        padding: 8px 15px;*/
-/*        flex-direction: column;*/
-/*        align-items: stretch;*/
-/*    }*/
+    .addresses ul {
+        gap: 8px;
+    }
 
-/*    header form {*/
-/*        max-width: 100%;*/
-/*        order: 3;*/
-/*    }*/
+    .address-item {
+        max-width: 240px;
+        font-size: 11px;
+    }
 
-/*    header nav {*/
-/*        order: 2;*/
-/*    }*/
+    main > img {
+        display: none;
+    }
 
-/*    header nav ul {*/
-/*        justify-content: center;*/
-/*    }*/
+    .delivery-payment-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
 
-/*    header a:last-child {*/
-/*        order: 4;*/
-/*        text-align: center;*/
-/*    }*/
+    footer.contacts {
+        flex-direction: column;
+        gap: 10px;
+    }
 
-/*    .dish-item {*/
-/*        flex: 1 1 100%;*/
-/*        max-width: 100%;*/
-/*    }*/
+    footer img.contacts {
+        width: 50px;
+        height: 50px;
+    }
 
-/*    .address-item {*/
-/*        flex: 1 1 100%;*/
-/*        max-width: 100%;*/
-/*    }*/
+    .opening-hours {
+        padding: 8px;
+    }
+}
 
-/*    .delivery-info-list {*/
-/*        grid-template-columns: 1fr;*/
-/*    }*/
+/* ОЧЕНЬ МАЛЕНЬКИЕ ЭКРАНЫ (до 1024px) */
 
-/*    .delivery-payment-container {*/
-/*        grid-template-columns: 1fr;*/
-/*    }*/
+@media screen and (max-width: 1024px) {
 
-/*    header form {*/
-/*        display: none;*/
-/*    }*/
+    body {
+        font-size: 14px;
+        padding-top: 70px;
+    }
 
-/*    tr {*/
-/*        grid-template-columns: 1fr;*/
-/*    }*/
+    h1 {
+        font-size: 1.8em;
+        letter-spacing: 1px;
+    }
 
-/*    .basket-items tr {*/
-/*        grid-template-columns: 1fr;*/
-/*    }*/
+    header {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 5px 10px;
+    }
 
-/*    .order-summary tr {*/
-/*        grid-template-columns: 1fr;*/
-/*    }*/
+    header img {
+        height: 45px;
+        align-self: center;
+    }
 
-/*    th, td {*/
-/*        text-align: center;*/
-/*    }*/
+    header form {
+        max-width: 100%;
+        order: 3;
+    }
 
-/*    footer.contacts {*/
-/*        flex-direction: column;*/
-/*    }*/
+    header nav {
+        order: 2;
+        width: 100%;
+    }
 
-/*    blockquote {*/
-/*        display: none;*/
-/*    }*/
+    header nav ul {
+        justify-content: center;
+        width: 100%;
+    }
 
-/*    .catalog-button a {*/
-/*        padding: 12px 25px;*/
-/*        font-size: 1.1em;*/
-/*    }*/
-/*}*/
+    header > .button {
+        order: 4;
+        align-self: center;
+        margin-top: 5px;
+    }
 
-/*@media screen and (max-width: 480px) {*/
-/*    h1 {*/
-/*        font-size: 1.5em;*/
-/*        letter-spacing: 1px;*/
-/*    }*/
+    .three-one-container {
+        grid-template-columns: 1fr;
+    }
 
-/*    h2 {*/
-/*        font-size: 1.15em;*/
-/*    }*/
+    .catalog-examples {
+        grid-template-columns: 1fr;
+    }
 
-/*    main {*/
-/*        padding: 10px;*/
-/*    }*/
+    .catalog-button {
+        display: none;
+    }
 
-/*    section {*/
-/*        padding: 15px;*/
-/*    }*/
+    .catalog-examples::after {
+        content: '';
+        grid-column: 1;
+    }
 
-/*    .button {*/
-/*        padding: 7px 12px;*/
-/*        font-size: 0.85em;*/
-/*    }*/
+    .menu > ul {
+        grid-template-columns: 1fr;
+    }
 
-/*    header img {*/
-/*        height: 50px;*/
-/*    }*/
+    .delivery-info-list {
+        grid-template-columns: 1fr;
+    }
 
-/*    footer img.contacts {*/
-/*        width: 30px;*/
-/*        height: 30px;*/
-/*    }*/
+    .halls-selection {
+        flex-direction: column;
+    }
 
-/*    .delivery-info img {*/
-/*        width: 100px;*/
-/*        height: 100px;*/
-/*    }*/
-/*}*/
+    .schedule-container nav {
+        flex-direction: column;
+        text-align: center;
+    }
 
-/*@media screen and (min-width: 1920px) {*/
-/*    main {*/
-/*        max-width: 1600px;*/
-/*    }*/
+    .basket-items tr {
+        grid-template-columns: 1fr;
+    }
 
-/*    h1 {*/
-/*        font-size: 3em;*/
-/*    }*/
+    .basket-items td {
+        text-align: center;
+    }
 
-/*    h2 {*/
-/*        font-size: 2.2em;*/
-/*    }*/
+    .order-summary tr {
+        grid-template-columns: 1fr;
+    }
 
-/*    .dish-item {*/
-/*        flex: 1 1 280px;*/
-/*        max-width: 320px;*/
-/*    }*/
+    footer nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
 
-/*    .delivery-info-list {*/
-/*        grid-template-columns: repeat(4, 1fr);*/
-/*    }*/
-/*}*/
+    .basement {
+        font-size: 0.75em;
+    }
+}
 
-/*@media screen and (min-width: 2560px) {*/
-/*    main {*/
-/*        max-width: 2000px;*/
-/*    }*/
+/* FULL HD (1367px - 1920px) - БАЗОВЫЕ СТИЛИ */
 
-/*    h1 {*/
-/*        font-size: 3.5em;*/
-/*    }*/
+@media screen and (min-width: 1367px) and (max-width: 1920px) {
 
-/*    h2 {*/
-/*        font-size: 2.8em;*/
-/*    }*/
+    body {
+        font-size: 16px;
+    }
 
-/*    body {*/
-/*        font-size: 18px;*/
-/*    }*/
+    main {
+        max-width: 1400px;
+    }
 
-/*    header {*/
-/*        padding: 20px 50px;*/
-/*    }*/
+    .reception-photo,
+    main > img,
+    .catalog-button {
+        display: block;
+    }
+}
 
-/*    main {*/
-/*        padding: 40px 60px;*/
-/*    }*/
-/*}*/
+/* 2K И ВЫШЕ (от 1921px) */
+
+@media screen and (min-width: 1921px) {
+
+    body {
+        font-size: 18px;
+    }
+
+    h1 {
+        font-size: 3em;
+    }
+
+    h2 {
+        font-size: 2.2em;
+    }
+
+    main {
+        max-width: 1800px;
+        padding: 15px 30px;
+    }
+
+    header {
+        padding: 15px 30px;
+    }
+
+    header img {
+        height: 80px;
+    }
+
+    header form {
+        max-width: 500px;
+    }
+
+    .button {
+        padding: 10px 20px;
+        font-size: 1em;
+    }
+
+    .menu > ul {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .catalog-examples {
+        grid-template-columns: 1fr 1fr 1fr 1fr 0.3fr;
+    }
+
+    .dish-item img {
+        height: 250px;
+    }
+
+    .delivery-info-list {
+        gap: 25px;
+    }
+
+    .delivery-info img {
+        width: 150px;
+        height: 150px;
+    }
+
+    footer.contacts {
+        padding: 20px 30px;
+        gap: 25px;
+    }
+
+    footer img.contacts {
+        width: 90px;
+        height: 90px;
+    }
+
+    section {
+        padding: 30px;
+        margin: 35px 0;
+    }
+
+    article {
+        padding: 25px;
+        margin: 25px 0;
+    }
+}
+
+/* Скрытие элементов на печать */
+@media print {
+    header,
+    footer,
+    .button,
+    button,
+    form {
+        display: none;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+    }
+}
+
+/* Оптимизация для высоких экранов */
+@media screen and (min-height: 1200px) {
+    section {
+        margin: 40px 0;
+    }
+}
+
+/* Адаптация для планшетов в альбомной ориентации */
+@media screen and (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+
+    .three-one-container {
+        grid-template-columns: 1.5fr 1fr;
+    }
+
+    .menu > ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .catalog-examples {
+        grid-template-columns: 1fr 1fr 0.2fr;
+    }
+}

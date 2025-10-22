@@ -404,8 +404,8 @@ footer nav ul li {
 }
 
 footer img.contacts {
-    width: 35px;
-    height: 35px;
+    width: 70px;
+    height: 70px;
     border-radius: 30%;
     transition: transform 0.3s ease;
 }
