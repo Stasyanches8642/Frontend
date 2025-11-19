@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title lang="en">Blossom</title>
+  <meta name="description" content="Официальный сайт ресторана Blossom.">
+  <meta name="keywords" content="ресторан, банкетный зал, еда в Питере, купить еду, забронировать столик">
+  <meta name="author" content="Филевская Анастасия">
+  <link rel="stylesheet" href="styles/common.css">
+  <link rel="stylesheet" href="styles/reviews.css">
+  <link rel="stylesheet" href="styles/media.css">
+  <script src="scripts/common.js"></script>
+  <script defer src="scripts/reviews.js"></script>
+</head>
+<body>
+  <header>
+    <a href="major.html"><img src="htdocs/img/logos/Logo.png" alt="Логотип"></a>
+    <form action="/search" method="get">
+      <label><input type="text" name="sp" placeholder="Поиск..."><span class="sr-only">Поиск по сайту</span></label>
+      <button type="submit">Найти</button>
+    </form>
+    <nav>
+      <ul>
+        <li><a href="catalog.html" class="button">Каталог</a></li>
+        <li><a href="basket.html" class="button">Корзина</a></li>
+        <li><a href="booking.html" class="button">Бронирование</a></li>
+        <li><a href="reviews.html" class="button">Отзывы</a></li>
+      </ul>
+    </nav>
+    <a href="authorization.html" class="button">Авторизация</a>
+  </header>
+  <div class="reviews-grid">
+    <section class="review-form-section">
+      <h2>Оставить отзыв</h2>
+      <form id="reviewForm">
+        <label>Имя:
+          <input type="text" name="name" required minlength="2">
+        </label>
+        <label>Оценка (1–5):
+          <input type="number" name="rating" min="1" max="5" required>
+        </label>
+        <label>Дата визита:
+          <input type="date" name="visitDate" required>
+        </label>
+        <label>Комментарий:
+          <textarea name="comment" required minlength="3" placeholder="Опишите качество еды, обслуживания и общие впечатления"></textarea>
+        </label>
+        <button type="submit">Добавить отзыв</button>
+      </form>
+    </section>
+    <img src="htdocs/img/good_review.jpg" alt="Лайк" class="restaurant-photo">
+  </div>
+  <section class="reviews-list-section">
+    <h2>Все отзывы</h2>
+    <div id="reviewTemplate" class="review-card">
+      <div class="review-header">
+        <h3 class="review-name"></h3>
+        <span class="review-rating"></span>
+      </div>
+      <p class="review-comment"></p>
+      <p class="review-visit"></p>
+      <button class="edit-btn">Редактировать</button>
+    </div>
+    <div id="reviewsContainer"></div>
+  </section>
+</body>
+</html>
