@@ -1,0 +1,72 @@
+﻿.review-form-section,
+.reviews-list-section {
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fffaf4;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.review-form-section h2,
+.reviews-list-section h2 {
+    margin-bottom: 15px;
+}
+
+
+.review-card {
+    display: none;
+    width: 100%;
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+
+.edit-btn {
+    margin-top: 10px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background-color: #f0c27b;
+}
+.edit-btn:hover {
+    background-color: #e2a95f;
+}
+
+.reviews-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.restaurant-photo {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.reviews-list-section {
+    grid-column: 1 / -1;
+}
+
+#reviewsContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
