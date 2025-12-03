@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="styles/media.css">
   <script src="scripts/common.js"></script>
   <script defer src="scripts/reviews.js"></script>
+  <script defer src="scripts/reviews-guests-api.js"></script>
 </head>
 <body>
 <header>
@@ -29,6 +30,32 @@
   </nav>
   <a href="authorization.html" class="button">Авторизация</a>
 </header>
+
+<section class="guests-section">
+  <h2>Самые частые гости ресторана</h2>
+  <button id="load-guests-btn" class="load-guests-button">Загрузить список гостей</button>
+
+  <div id="guests-preloader" class="guests-preloader" style="display: none;">
+    <div class="guests-spinner"></div>
+    <p>Загрузка списка гостей...</p>
+  </div>
+
+  <div id="guests-error" class="guests-error-message" style="display: none;">
+    <h3 class="error-title"></h3>
+    <p class="error-text"></p>
+    <button class="retry-button">Попробовать снова</button>
+  </div>
+
+  <template id="guest-template">
+    <div class="guest-item">
+      <span class="guest-number"></span>
+      <span class="guest-name"></span>
+    </div>
+  </template>
+
+  <div id="guests-container" class="guests-container"></div>
+</section>
+
 <div class="reviews-grid">
   <section class="review-form-section">
     <h2>Оставить отзыв</h2>
@@ -50,6 +77,7 @@
   </section>
   <img src="htdocs/img/good_review.jpg" alt="Лайк" class="restaurant-photo">
 </div>
+
 <section class="reviews-list-section">
   <h2>Все отзывы</h2>
   <div id="reviewTemplate" class="review-card">
@@ -59,10 +87,7 @@
     </div>
     <p class="review-comment"></p>
     <p class="review-visit"></p>
-    <div class="review-buttons">
-      <button class="edit-btn">Редактировать</button>
-      <button class="delete-btn">Удалить</button>
-    </div>
+    <button class="edit-btn">Редактировать</button>
   </div>
   <div id="reviewsContainer"></div>
 </section>
