@@ -14,13 +14,20 @@ function createReviewCard(review, index) {
     card.dataset.index = index;
 
 
-    card.querySelector(".review-name").textContent = review.name;
-    card.querySelector(".review-rating").textContent = `Оценка: ${review.rating}`;
-    card.querySelector(".review-comment").textContent = review.comment;
-    card.querySelector(".review-visit").textContent = `Дата визита: ${review.visitDate}`;
+    const nameEl = card.querySelector(".review-name");
+    const ratingEl = card.querySelector(".review-rating");
+    const commentEl = card.querySelector(".review-comment");
+    const visitEl = card.querySelector(".review-visit");
+    const editBtn = card.querySelector(".edit-btn");
 
+    if (nameEl) nameEl.textContent = review.name;
+    if (ratingEl) ratingEl.textContent = `Оценка: ${review.rating}`;
+    if (commentEl) commentEl.textContent = review.comment;
+    if (visitEl) visitEl.textContent = `Дата визита: ${review.visitDate}`;
 
-    card.querySelector(".edit-btn").addEventListener("click", () => editReview(index));
+    if (editBtn) {
+        editBtn.addEventListener("click", () => editReview(index));
+    }
 
 
     return card;
